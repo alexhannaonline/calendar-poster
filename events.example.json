@@ -1,0 +1,12 @@
+{
+  "categories": {
+    "Birthday": "#707070",
+    "Anniversary": "#5F8575",
+    "Personal": "#9d83ab"
+  },
+  "events": [
+    {"date": "03-15", "category": "Birthday", "name": "Jamie", "year": "1990"},
+    {"date": "07-04", "category": "Personal", "name": "Adopted the dog", "year": "2021"},
+    {"date": "09-20", "category": "Anniversary", "name": "Wedding Anniversary", "year": "2018"}
+  ]
+}

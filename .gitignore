@@ -1,0 +1,6 @@
+events.json
+*.png
+!example_calendar.png
+__pycache__/
+*.pyc
+.venv/
